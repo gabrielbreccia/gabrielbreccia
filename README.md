@@ -50,11 +50,8 @@ I manage Windows device fleets, automate routines with **PowerShell** and **Grou
 ![ManageEngine](https://img.shields.io/badge/ManageEngine_Endpoint_Central-FF6C37?style=flat-square)
 ![Active Directory](https://img.shields.io/badge/Active_Directory_/_GPO-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=flat-square&logo=windows&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![GLPI](https://img.shields.io/badge/GLPI-1F3A5F?style=flat-square)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+![Virtualization](https://img.shields.io/badge/Virtualization-VMware_/_Hyper--V_/_VirtualBox-607078?style=flat-square&logo=vmware&logoColor=white)
+![ITSM](https://img.shields.io/badge/ITSM-1F3A5F?style=flat-square)
 
 </div>
 
