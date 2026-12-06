@@ -1,7 +1,3 @@
-<!-- ===================================================================== -->
-<!--  GitHub profile README                                                -->
-<!--  Replace SEU_LINKEDIN with the end of your LinkedIn URL.              -->
-<!-- ===================================================================== -->
 
 <div align="center">
 
@@ -33,7 +29,7 @@ Languages    : Portuguese (native), English (upper-intermediate)
 Fun fact     : Into Buddhist philosophy 🪷
 ```
 
-I manage Windows device fleets, automate routines with **PowerShell** and **Group Policy**, administer **Active Directory / Entra ID**, and support users across Windows, macOS and Linux. I'm currently studying to move into **DevOps** — and this GitHub is where I document that journey.
+I manage Windows device fleets, automate routines with **PowerShell** and **Group Policy**, administer **Active Directory / Entra ID**, and support users across Windows, macOS and Linux. I'm currently studying DevOps basics — and this GitHub profile is where I document that journey.
 
 ---
 
@@ -77,14 +73,13 @@ timeline
     title Career path
     2022 : Administrative Apprentice
     2023 : Support Analyst I
-    2025 : Mid-level IT Analyst
-    Next step : DevOps 🚀
+    2026 : Mid-level IT Analyst
 ```
 
 </details>
 
 <details>
-<summary><b>🚀 DevOps learning roadmap (click to expand)</b></summary>
+<summary><b>Learning roadmap (click to expand)</b></summary>
 <br/>
 
 - [x] Observability & monitoring (Datadog certified)
@@ -92,7 +87,7 @@ timeline
 - [ ] Git and GitHub for everyday version control
 - [ ] Linux and Bash administration
 - [ ] Docker and containers
-- [ ] CI/CD with GitHub Actions
+- [ ] CI/CD basics
 - [ ] Infrastructure as Code (Terraform)
 - [ ] Kubernetes basics
 
@@ -102,10 +97,9 @@ timeline
 <summary><b>⚡ Things I've automated (click to expand)</b></summary>
 <br/>
 
-- PowerShell scripts for mass browser version rollbacks
-- Wallpaper and lock screen deployment via Group Policy
+- Software installation and endpoint configuration through PowerShell scripts
 - Battery optimization and cleanup routines on endpoints
-- Agent installs, OS deployment and MDM with Endpoint Central
+- Linux (Ubuntu) Bash script for segmented software installation
 
 </details>
 
